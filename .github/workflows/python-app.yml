@@ -18,4 +18,4 @@ jobs:
           python-version: '3.12'
 
       - name: Run Hello World
-        run: python Test.py
+        run: python Hello.py
